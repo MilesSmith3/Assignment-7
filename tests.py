@@ -3,7 +3,7 @@
 # Please exercise them enough to
 # show they work under different combinations
 # of operations and different orders of those operations
-# Modified by: 
+# Modified by: Miles Smith
 import unittest
 from stack import Stack
 from que import Queue
