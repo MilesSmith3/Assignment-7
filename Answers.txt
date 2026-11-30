@@ -1,1 +1,12 @@
+Please write your answers in a file called "answers.txt" with your names
+at the top in this repository. Please number each answer.
 
+1. List 3 examples of a real world queue.
+A line at gamestop, songs queued in a playlist, cars waiting to enter the car wash.
+
+2. List 3 examples of a real world stack.
+Stack of plates in the cafe, stack of clothes that you are about to put in the drawer and a stack of books in the bookstore.
+3. If a piece of software passes all of its unit tests does it necessarily work correctly? Why or why not?
+No because it's possible that there are still flaws buh what it tested for still ran, but if it were to test something else where the flawed code was used then it wouldn't run.
+4. Why is a linked list better than a fixed-size array for implementing stacks and queues?
+A linked list can add or delete quickly and has a lot of room where a fixed size array has a set amount of space which can run out of room.
